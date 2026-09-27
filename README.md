@@ -1,6 +1,6 @@
 # Destiny-AMP
 
-A native desktop music player with a two-deck DJ-style audio engine, genre-aware
+A native desktop music player with a four-deck DJ-style audio engine, genre-aware
 library organization, and an optional artist database for genre/similarity lookups.
 
 ## Download
@@ -20,7 +20,7 @@ current release for the app's built-in updater.
 
 ## Apps
 
-- **Destiny**: the player. Two-deck playback, crossfading, library browsing
+- **Destiny**: the player. Four-deck playback, crossfading, library browsing
   by genre.
 - **TidyStax**: a companion tool for curating and cleaning up a music
   library (tagging, duplicate detection, genre triage).
