@@ -1,5 +1,7 @@
 # Destiny-AMP
 
+<img src="images/destiny-amp.png" alt="Destiny-AMP player with two decks, a track pool scored by genre, BPM and key, and a genre graph" width="560">
+
 A native desktop music player with a four-deck DJ-style audio engine, genre-aware
 library organization, and an optional artist database for genre/similarity lookups.
 
